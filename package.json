@@ -1,0 +1,43 @@
+{
+  "name": "aws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "@apps": "fn() {  pnpm --filter \"@apps/$1\" \"${@:2}\"; }; fn",
+    "@infra/constructs": "pnpm --filter @infra/constructs",
+    "@infra/org": "pnpm --filter @infra/org",
+    "@infra/oidc-github": "pnpm --filter @infra/oidc-github",
+    "@infra/stateful": "pnpm --filter @infra/stateful",
+    "@infra/us-east-one": "pnpm --filter @infra/us-east-one",
+    "@infra/platform": "fn() {  pnpm --filter \"@platform/$1\" \"${@:2}\"; }; fn",
+    "@infra/apps": "fn() {  pnpm --filter \"@applications/$1\" \"${@:2}\"; }; fn",
+    "@shared/infra": "pnpm --filter @shared/infra",
+    "lint": "oxlint",
+    "test": "pnpm -r test",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.29.3",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "devDependencies": {
+    "@action-validator/cli": "^0.6.0",
+    "@action-validator/core": "^0.6.0",
+    "oxfmt": "latest",
+    "oxlint": "latest",
+    "@commitlint/cli": "^20.4.1",
+    "@commitlint/config-conventional": "^20.4.1",
+    "aws-cdk": "catalog:",
+    "commitlint": "^20.4.1",
+    "ember-template-lint": "^7.9.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "tsx": "^4.21.0",
+    "yamllint-ts": "^0.1.0"
+  }
+}
